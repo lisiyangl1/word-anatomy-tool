@@ -1,5 +1,7 @@
 # 单词解剖台 · Word Anatomy
 
+[![在线试用](https://img.shields.io/badge/在线试用-立即开始-2f6bff?style=for-the-badge)](https://lisiyangl1.github.io/word-anatomy-tool/)
+
 > 一个单文件、纯前端的英文单词解析工具：把「音标 / 音节 / 词根词缀 / 释义例句 / 同义词」五层信息放进一屏，双击 HTML 就能用。
 
 - 在线使用：<https://lisiyangl1.github.io/word-anatomy-tool/>（GitHub Pages 托管，无需下载）
@@ -344,4 +346,3 @@ Copyright (c) 2026 lisiyangl1
 2. 若你二次分发，建议同时保留第 7 节的来源说明，方便他人追溯数据出处。
 
 修改版权人：直接编辑 `LICENSE` 第一行 `Copyright (c) 2026 lisiyangl1` 即可。
-
